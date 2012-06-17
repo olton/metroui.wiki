@@ -1,15 +1,15 @@
 ## Basic concepts
 
-<div class="metro">
-    <div class="metr-sections">
-         <div class="metro-section">
-             <div class="tile"></div>
+&lt;div class=&quot;metro&quot;&gt;
+    &lt;div class=&quot;metr-sections&quot;&gt;
+         &lt;div class=&quot;metro-section&quot;&gt;
+             &lt;div class=&quot;tile&quot;&gt;&lt;/div&gt;
              ... // more tiles
-             <div class="tile"></div>
-         </div>
+             &lt;div class=&quot;tile&quot;&gt;&lt;/div&gt;
+         &lt;/div&gt;
          ... // more sections
-    </div>
-</div>
+    &lt;/div&gt;
+&lt;/div&gt;
 
 ## Tiles sizes
 
@@ -26,10 +26,10 @@ To specify the size of the tiles, the following classes:
 dimensions of width and height can be combined
 
 ## Examples
-<div class="tile">...</div> - default 150x150 tile object
-<div class="tile tile-double">...</div> - 150*2x150 tile object
-<div class="tile tile-double-vertical">...</div> - 150x150*2 tile object
-<div class="tile tile-double tile-double-vertical">...</div> - 150*2x150*2 tile object
+&lt;div class=&quot;tile&quot;&gt;...&lt;/div&gt; - default 150x150 tile object
+&lt;div class=&quot;tile tile-double&quot;&gt;...&lt;/div&gt; - 150*2x150 tile object
+&lt;div class=&quot;tile tile-double-vertical&quot;&gt;...&lt;/div&gt; - 150x150*2 tile object
+&lt;div class=&quot;tile tile-double tile-double-vertical&quot;&gt;...&lt;/div&gt; - 150*2x150*2 tile object
 
 ** predefined background colors **
 .bg-color-blue
@@ -53,11 +53,11 @@ define internal centered image with size 96x96 px
 
 ** example **
 
-<div class="tile">
-    <div class="tile-icon-large">
-        <img />
-    </div>
-</div>
+&lt;div class=&quot;tile&quot;&gt;
+    &lt;div class=&quot;tile-icon-large&quot;&gt;
+        &lt;img /&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
 
 **.tile-icon-cover**
 **.tile-icon**
