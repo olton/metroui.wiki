@@ -72,5 +72,3 @@ define internal centered image with size 96x96 px
 
 **.tile-content-main**
 **.tile-content-sub**
-
-**.tile-icon-cover**
