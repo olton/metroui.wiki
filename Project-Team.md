@@ -1,10 +1,9 @@
-
 ## Sergey Pimenov
-Kiev, Ukraine
-Project owner, team leader
-CSS/LESS, HTML, Javascript
+Kiev, Ukraine. 
+Project owner, team leader. 
+CSS/LESS, HTML, Javascript.
 
 ## Sergey Volkov
-Voljskiy, Russia
-Project member
-Javascript 
+Voljskiy, Russia. 
+Project member. 
+Javascript.
