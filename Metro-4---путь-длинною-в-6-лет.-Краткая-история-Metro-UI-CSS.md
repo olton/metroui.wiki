@@ -1,7 +1,7 @@
 # Metro 4 - путь длинною в 6 лет. Краткая история Metro UI CSS
 
- Официальный сайт проекта: https://metroui.org.ua
- GitHub: https://github.com/olton/Metro-UI-CSS
+- Официальный сайт проекта: https://metroui.org.ua
+- GitHub: https://github.com/olton/Metro-UI-CSS
 
 Эта история началась в далеком 2012 году, когда широкими шагами по планете начала свой путь Windows 8. Находясь под впечатлением плиточного интерфейса стартовой страницы это операционной системы, я решил сделать такую же на HTML, CSS и JavaScript. 
 
